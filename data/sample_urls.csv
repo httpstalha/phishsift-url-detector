@@ -1,0 +1,69 @@
+url,label,note
+https://www.jazzcash.com.pk/,safe,official wallet site
+https://www.easypaisa.com.pk/,safe,official wallet site
+https://www.meezanbank.com/,safe,official bank site
+https://www.hbl.com/personal/,safe,official bank site
+https://www.mcb.com.pk/,safe,official bank site
+https://www.bankalfalah.com/,safe,official bank site
+https://www.sbp.org.pk/,safe,official central bank
+https://www.nadra.gov.pk/,safe,official govt portal
+https://www.fbr.gov.pk/,safe,official govt portal
+https://www.daraz.pk/,safe,official marketplace
+https://www.paypal.com/signin,safe,official signin page
+https://accounts.google.com/,safe,official accounts subdomain
+https://www.microsoft.com/en-pk,safe,official vendor site
+https://www.apple.com/,safe,official vendor site
+https://www.netflix.com/browse,safe,official streaming
+https://www.facebook.com/,safe,official social
+https://www.instagram.com/,safe,official social
+https://www.whatsapp.com/,safe,official messaging
+https://www.amazon.com/gp/cart/view.html,safe,official store
+https://www.binance.com/en,safe,official exchange
+https://www.tcs.com.pk/tracking,safe,official courier tracking
+https://github.com/login,safe,developer login
+https://en.wikipedia.org/wiki/Phishing,safe,encyclopedia article
+https://www.bbc.com/news,safe,news site
+https://www.dawn.com/,safe,news site
+https://www.python.org/downloads/,safe,language site
+https://docs.python.org/3/library/urllib.parse.html,safe,documentation
+https://www.example.com/,safe,reserved example domain
+https://www.example.org/about,safe,reserved example domain
+https://stackoverflow.com/questions,safe,q and a site
+https://www.who.int/news-room,safe,health agency
+https://www.unicef.org/pakistan,safe,un agency
+https://secure-jazzcash-login.xyz/verify,phishing,brand in domain plus suspicious tld
+http://jazzcash-verify-account.top/login,phishing,brand plus keywords over http
+https://easypaisa-secure-update.click/otp,phishing,wallet impersonation
+http://login.easypaisa.verify-wallet.xyz/,phishing,brand in subdomain
+https://meezanbank-secure-login.online-verify.xyz/,phishing,bank impersonation
+http://hbl-account-update.xyz/confirm,phishing,bank impersonation short token
+https://www.paypa1.com/login,phishing,digit swap typosquat
+https://g00gle-secure-login.xyz/verify,phishing,digit swap plus keywords
+https://amaz0n-billing-update.top/account,phishing,digit swap plus billing
+https://netfliix-billing.xyz/update,phishing,typosquat
+https://faceb00k-login-verify.click/,phishing,digit swap typosquat
+https://instagran-verify-account.xyz/login,phishing,typosquat
+https://whatsapp-prize-winner.xyz/claim,phishing,prize scam
+http://185.220.10.44/jazzcash/login,phishing,raw ip host
+http://192.168.1.10/admin/login,phishing,private ip host
+https://bit.ly/verify-your-account-now,phishing,shortener plus keywords
+https://tinyurl.com/secure-login-update,phishing,shortener plus keywords
+http://nadra-cnic-verify.xyz/update,phishing,govt impersonation
+https://fbr-tax-refund-claim.top/verify,phishing,tax refund scam
+https://tcs-parcel-redelivery-fee.xyz/pay,phishing,courier fee scam
+https://leopardscourier-track-parcel.click/verify,phishing,courier impersonation
+https://daraz-free-gift-winner.xyz/claim,phishing,prize scam marketplace
+http://secure.bankalfalah-login.verify-now.top/,phishing,brand in subdomain
+https://mcb-secure-otp-verify.xyz/login,phishing,bank otp harvest
+https://ubl-account-suspended.xyz/unlock,phishing,suspension lure
+https://alliedbank-kyc-update.click/verify,phishing,kyc harvest
+https://binance-wallet-recovery.xyz/seed,phishing,crypto recovery scam
+http://microsoft-security-alert-verify.top/login,phishing,tech support scam
+https://apple-id-locked-verify.xyz/unlock,phishing,account locked lure
+http://login.verify.secure.update-account.xyz/,phishing,stacked subdomains keywords
+https://xn--jazzcash-verify-9p4b.xyz/login,phishing,punycode host
+http://example.com@185.220.10.45/login,phishing,at sign hides ip host
+https://secure-login-verify-account-update.xyz/password,phishing,keyword stuffed domain
+http://wallet-verify-now.xyz:8080/login,phishing,nonstandard port over http
+https://invoice-download.xyz/invoice.pdf.exe,phishing,double extension malware lure
+https://prize-claim-now.top/winner.apk,phishing,executable download lure
